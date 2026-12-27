@@ -21,7 +21,7 @@ Founder of **ScholyHub** & **Remotire** · Chief People Officer at **Z360** · I
 
 I'm not a developer by training. I'm a people person who got tired of waiting for someone else to build the tools I needed, so I started building them myself with AI.
 
-Hiring is my day job, so most of my ideas come from the same place: getting people to the right opportunities. Lately I've started open-sourcing what I know about it.
+Hiring is my day job, so most of my ideas come from the same place: getting people to the right opportunities. I've open-sourced what I know about it, and lately I've been building small apps for everyday problems too.
 
 ### 🧰 Featured: [remote-hiring-skills](https://github.com/osamabinjannat/remote-hiring-skills)
 
@@ -42,12 +42,24 @@ Try it in Claude Code:
 
 [Explore the skills →](https://github.com/osamabinjannat/remote-hiring-skills) · [Read how I hire →](https://github.com/osamabinjannat/remote-hiring-skills/blob/main/docs/hiring-playbook.md)
 
+### 🆕 Fresh out of the workshop
+
+**🔐 [USB Vault](https://github.com/osamabinjannat/USB-Vault)**: put a password on your USB drive. One portable Windows app with AES-256-GCM encryption, no installation and no admin rights. Photos, videos and PDFs open right inside it. It's in beta and hasn't had an independent security audit, so keep a backup.
+
+[Website](https://osamabinjannat.github.io/USB-Vault/) · [Download](https://github.com/osamabinjannat/USB-Vault/releases)
+
+**📥 [ZUNO](https://github.com/osamabinjannat/zuno)**: a tiny open-source Android app that saves public videos, photos and audio from Instagram, X, Facebook, Pinterest and Bluesky, plus WhatsApp Statuses you've viewed. No account, no ads, no tracking.
+
+[Website](https://osamabinjannat.github.io/zuno/) · [Download the APK](https://github.com/osamabinjannat/zuno/releases/latest)
+
 ### ⚡ Right now
 
-- 🧰 Adding new skills to **remote-hiring-skills**, starting with outreach messages and reference checks
+- 🔐 Improving **USB Vault** while it's in beta
+- 🧰 Next for **remote-hiring-skills**: outreach messages and reference checks
 - 🔨 Building **Remotire**, so global startups can hire great people from Pakistan
 - 🎓 Growing **ScholyHub**, helping students find universities and scholarships abroad
 - 🌱 Sketching out **GreenRozgar**: jobs × sustainability
+- 📚 Studying for a Master's in Business Management at Sapienza University of Rome
 - 💼 Day job: leading people at [Z360](https://z360.ai), an AI-powered CRM
 
 ### 🚢 Things I've shipped
@@ -55,6 +67,8 @@ Try it in Claude Code:
 | Project | What it is | Status |
 |---|---|:---:|
 | 🧰 **[remote-hiring-skills](https://github.com/osamabinjannat/remote-hiring-skills)** | Free, open-source AI skills for remote and cross-border hiring | ![Open source](https://img.shields.io/badge/Open_source-7C6CF2?style=flat-square) |
+| 🔐 **[USB Vault](https://github.com/osamabinjannat/USB-Vault)** | Password-protect a USB drive on Windows, open source | ![Beta](https://img.shields.io/badge/Beta-f0ad4e?style=flat-square) |
+| 📥 **[ZUNO](https://github.com/osamabinjannat/zuno)** | Android app for saving media from social apps, open source | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
 | 🎓 **[ScholyHub](https://scholyhub.com)** | Universities, scholarships and admissions in one searchable place | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
 | 💼 **[Remotire](https://www.remotire.com)** | Pre-vetted talent from Pakistan for US & EU startups | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
 | 🌐 **[osamabinjannat.com](https://www.osamabinjannat.com)** | My personal site and blog | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
@@ -72,9 +86,9 @@ I describe it. AI builds it. I break it. We fix it together.
   <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex"/>
 </p>
 
-Most of my projects end up running on:
+Most of my web projects run on the first five. The apps brought in Python and Kotlin, and Astro handles the content sites:
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,react,supabase,tailwind" alt="Next.js, TypeScript, React, Supabase, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=nextjs,ts,react,supabase,tailwind,astro,python,kotlin" alt="Next.js, TypeScript, React, Supabase, Tailwind CSS, Astro, Python, Kotlin" />
 
 ### 💬 Ask me about
 
@@ -84,11 +98,33 @@ Vibe coding as a non-developer · using AI in hiring without letting it judge pe
 
 - I've read 56,000+ resumes, so I have *opinions*
 - I once joined a company with zero HR and hired 150+ people into it
+- Across every company I've hired for, the total is 560+ people
+- I speak Urdu, English and Chinese
 - My best ideas show up halfway up a mountain 🏔️
 
 ### ✍️ I also write
 
-Short essays on hiring and using AI at work → [osamabinjannat.com/blog](https://www.osamabinjannat.com/blog)
+Essays on hiring, people and using AI at work. Good places to start:
+
+- 🤖 [Where AI Actually Helps Inside a People Function](https://www.osamabinjannat.com/blog/where-ai-actually-helps-in-a-people-function)
+- ⏱️ [Time-to-Hire Is a Queueing Problem, Not a Sourcing Problem](https://www.osamabinjannat.com/blog/time-to-hire-is-a-queueing-problem)
+- 📈 [What Breaks When a Team Crosses Fifty](https://www.osamabinjannat.com/blog/what-breaks-when-a-team-crosses-fifty)
+- 🌱 [Hiring Your First Ten People](https://www.osamabinjannat.com/blog/hiring-your-first-ten-people)
+
+[Read all essays →](https://www.osamabinjannat.com/blog)
+
+### 🎓 Study and research
+
+- **Master's in Business Management**, Sapienza University of Rome (in progress, expected 2027)
+- **BBA in Human Resource Management**, NUML, Pakistan
+- **HRCI Human Resource Associate** professional certificate
+- **Three peer-reviewed papers**, on AI in operational excellence, organizational culture and knowledge management, and how supervisors' phone habits affect their teams
+
+### 🤝 Work with me
+
+I take on select advisory work: remote hiring, building a people function from zero, and practical AI adoption in HR. Tell me what you're building → [hello@osamabinjannat.com](mailto:hello@osamabinjannat.com)
+
+Tried one of my projects? Open an issue on its repo. Bug reports and ideas are welcome.
 
 <!--
 GitHub stats: turn these back on once you have a few more public repos.
