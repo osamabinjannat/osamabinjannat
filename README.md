@@ -39,10 +39,6 @@ Try it in Claude Code:
 
 ### 🆕 Fresh out of the workshop
 
-**🔐 [USB Vault](https://github.com/osamabinjannat/USB-Vault)**: put a password on your USB drive. One portable Windows app with AES-256-GCM encryption, no installation and no admin rights. Photos, videos and PDFs open right inside it. It's in beta and hasn't had an independent security audit, so keep a backup.
-
-[Website](https://osamabinjannat.github.io/USB-Vault/) · [Download](https://github.com/osamabinjannat/USB-Vault/releases)
-
 **📥 [ZUNO](https://github.com/osamabinjannat/zuno)**: a tiny open-source Android app that saves public videos, photos and audio from Instagram, X, Facebook, Pinterest and Bluesky, plus WhatsApp Statuses you've viewed. No account, no ads, no tracking.
 
 [Website](https://osamabinjannat.github.io/zuno/) · [Download the APK](https://github.com/osamabinjannat/zuno/releases/latest)
@@ -61,7 +57,6 @@ Try it in Claude Code:
 | Project | What it is | Status |
 |---|---|:---:|
 | 🧰 **[remote-hiring-skills](https://github.com/osamabinjannat/remote-hiring-skills)** | Free, open-source AI skills for remote and cross-border hiring | 🟣 Open source |
-| 🔐 **[USB Vault](https://github.com/osamabinjannat/USB-Vault)** | Password-protect a USB drive on Windows, open source | 🟡 Beta |
 | 📥 **[ZUNO](https://github.com/osamabinjannat/zuno)** | Android app for saving media from social apps, open source | 🟢 Live |
 | 🎓 **[ScholyHub](https://scholyhub.com)** | Universities, scholarships and admissions in one searchable place | 🟢 Live |
 | 💼 **[Remotire](https://www.remotire.com)** | Pre-vetted talent from Pakistan for US & EU startups | 🟢 Live |
